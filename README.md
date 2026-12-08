@@ -10,7 +10,7 @@ B.S. in Computer Science, University of Utah (2024).
 League of Legends analytics platform on Spring Boot, PostgreSQL and Redis.
 - A scheduled pipeline has collected 140K+ matches and 35K+ LP snapshots for 1,200+ players
 - A Redis cache serves 65% of Riot API lookups, cutting match-history loads from ~700 ms to ~200 ms
-- Zero-downtime blue/green deploys to AWS EC2 (0 of 1,000+ requests failed during a measured deploy), gated on 900+ automated tests
+- Zero-downtime blue/green deploys to AWS EC2 (0 of 1,000+ requests failed during a measured deploy), gated on 1,000+ automated tests
 
 **[JobFlow](https://github.com/jianweicheng0822/JobFlow)** · [live](https://jobflow.lumis.software)  
 Multi-user job application tracker: Spring Boot REST API on MySQL.
